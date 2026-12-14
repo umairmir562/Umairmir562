@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Umair Iftikhar 👋
 
-<!--
-**umairmir562/Umairmir562** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Graduate | Web & App Developer** — Muzaffarabad, Azad Kashmir, Pakistan
 
-Here are some ideas to get you started:
+Bachelor's in Artificial Intelligence from the University of Azad Jammu and Kashmir (2021–2025), with hands-on experience in machine learning, NLP, computer vision, and full-stack development. I have completed **80+ approved ML evaluation tasks** and I am open to **AI Engineer, AI Developer, Web Developer, and App Developer** roles — in Pakistan and remote.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- **AI / ML:** Python, Machine Learning, NLP (NLTK), Computer Vision (OpenCV)
+- **Development:** Web Development, App Development, Full-Stack Development, WordPress
+- **Hardware / IoT:** Arduino, RFID
+- **Design:** Figma
+
+## 🚀 Projects
+
+- **Dashgrab** — Smart billing system built with Arduino and RFID (Final Year Project)
+- **AI Chatbot for Student Queries** — Python, NLTK and NLP based chatbot that answers student questions
+- **Smart Attendance with Facial Recognition** — OpenCV based automated attendance system
+- **[Student Performance Prediction](https://github.com/umairmir562/StudentPerformancePrediction-ML-main)** — Machine learning project to predict student performance
+
+## 🎓 Certifications & Training
+
+- **Artificial Intelligence** — NAVTTC (2024–2025)
+- **Full Stack Development** — PSEB (2025)
+- **Youth and Media Workshop** — Government of Azad Jammu and Kashmir (2025)
+
+## 📫 Connect with me
+
+- **LinkedIn:** [linkedin.com/in/umair-iftikhar-6788a5283](https://www.linkedin.com/in/umair-iftikhar-6788a5283)
