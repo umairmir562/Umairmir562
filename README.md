@@ -2,6 +2,13 @@
 
 **AI Graduate | Web & App Developer** — Muzaffarabad, Azad Kashmir, Pakistan
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Full Stack](https://img.shields.io/badge/Full_Stack_Development-000000?style=for-the-badge)
+
 Bachelor's in Artificial Intelligence from the University of Azad Jammu and Kashmir (2021–2025), with hands-on experience in machine learning, NLP, computer vision, and full-stack development. I have completed **80+ approved ML evaluation tasks** and I am open to **AI Engineer, AI Developer, Web Developer, and App Developer** roles — in Pakistan and remote.
 
 ## 🛠️ Skills
