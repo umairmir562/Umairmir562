@@ -13,10 +13,10 @@ Bachelor's in Artificial Intelligence from the University of Azad Jammu and Kash
 
 ## 🚀 Projects
 
-- **Dashgrab** — Smart billing system built with Arduino and RFID (Final Year Project)
-- **AI Chatbot for Student Queries** — Python, NLTK and NLP based chatbot that answers student questions
-- **Smart Attendance with Facial Recognition** — OpenCV based automated attendance system
-- **[Student Performance Prediction](https://github.com/umairmir562/StudentPerformancePrediction-ML-main)** — Machine learning project to predict student performance
+- **[Dashgrab — Smart Billing System](https://github.com/umairmir562/dashgrab-smart-billing)** — Arduino and RFID based smart billing system (Final Year Project)
+- **[AI Chatbot for Student Queries](https://github.com/umairmir562/ai-chatbot-student-queries)** — Python, NLTK and NLP based chatbot that answers student questions
+- **[Smart Attendance with Facial Recognition](https://github.com/umairmir562/smart-attendance-facial-recognition)** — OpenCV based automated attendance system
+- **[Student Performance Prediction](https://github.com/umairmir562/StudentPerformancePrediction-ML-main)** — Machine learning classifiers predicting student performance class
 
 ## 🎓 Certifications & Training
 
